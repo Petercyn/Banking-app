@@ -7,6 +7,8 @@ import { StatsCard } from "@/components/StatsCard";
 import { TransactionList } from "@/components/TransactionList";
 import { TransferModal } from "@/components/TransferModal";
 import { useBanking } from "@/context/BankingContext";
+import { StatusBar } from "expo-status-bar";
+import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function IndexScreen() {
   const [isTransferModalVisible, setIsTransferModalVisible] = useState(false);
@@ -40,7 +42,8 @@ export default function IndexScreen() {
   };
 
   return (
-    <View className="flex-1 bg-gray-50">
+    <SafeAreaView className="flex-1 bg-gray-50">
+      <StatusBar style="auto" />
       <Header />
       <ScrollView className="flex-1">
         <BalanceCard />
@@ -54,6 +57,6 @@ export default function IndexScreen() {
         onClose={handleCloseTransferModal}
         onTransfer={handleTransfer}
       />
-    </View>
+    </SafeAreaView>
   );
 }

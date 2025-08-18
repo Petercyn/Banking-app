@@ -6,7 +6,7 @@ export function BalanceCard() {
   const { balance } = useBanking();
 
   return (
-    <View className="bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl p-6 mx-4 my-4">
+    <View className="bg-blue-600 rounded-2xl p-6 mx-4 my-4">
       <AppText size="small" color="primary" className="text-blue-100 mb-2">
         Current Balance
       </AppText>

@@ -12,13 +12,13 @@ export function QuickActions({ onTransferPress }: QuickActionsProps) {
       <AppText size="large" bold className="mb-4">
         Quick Actions
       </AppText>
-      <View className="flex-row space-x-3">
+      <View className="flex-row gap-3 space-x-3">
         <View className="flex-1">
           <Button title="Transfer" theme="primary" onPress={onTransferPress} />
         </View>
         <View className="flex-1">
           <Button
-            title="Pay Bills"
+            title="Bills"
             theme="secondary"
             onPress={() => console.log("Pay Bills pressed")}
           />

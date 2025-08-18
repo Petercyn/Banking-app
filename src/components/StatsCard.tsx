@@ -7,7 +7,7 @@ export function StatsCard() {
       <AppText size="large" bold className="mb-4">
         This Month
       </AppText>
-      <View className="flex-row space-x-3">
+      <View className="flex-row gap-3 space-x-3">
         <View className="flex-1 bg-white p-4 rounded-xl border border-gray-200">
           <AppText size="small" color="secondary" className="mb-1">
             Income
